@@ -1,4 +1,4 @@
-# Schulcloud-Mailchecker
+# Schulcloud-Mailchecker für Thüringen
 
 **Kostenloses Hilfstool für Lehrkräfte zur automatischen Benachrichtigung bei neuen Schulcloud-Mails**
 
