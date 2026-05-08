@@ -1,0 +1,36 @@
+# Private Konfigurationen und Zugangsdaten
+config.json
+status.json
+
+# Lokale Startdateien
+mailchecker_starter.bat
+Schulcloud-Mailchecker-Autostart.bat
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtuelle Umgebungen
+.venv/
+venv/
+env/
+
+# PyInstaller / Build-Artefakte
+build/
+dist/
+*.spec
+
+# Installer-Ausgaben
+Installer/
+*.exe
+
+# Logs und Screenshots
+*.log
+*.png
+
+# Editor / System
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
